@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <form class="parent">
+            <h1>Contact form</h1>
+
+            <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="field">
+                <label for="birthday">Birthday</label>
+                <input type="date" id="birthday" name="birthday">
+            </div>
+
+            <div class="field">
+                <label for="departement">Department</label>
+                <select name="departement" id="departement">
+                    <option value="HR">HR</option>
+                    <option value="MK">MK</option>
+                    <option value="IT">IT</option>
+                    <option value="SC">SC</option>
+                    <option value="ER">ER</option>
+                    <option value="IN">IN</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="message">Anything to add?</label>
+                <textarea id="message" name="message" rows="3"></textarea>
+            </div>
+
+            <input type="submit" value="Submit">
+        </form>
+        <script src="Script.js"></script>
+    </body>
+</html>
